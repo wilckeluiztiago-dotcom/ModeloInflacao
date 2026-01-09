@@ -1,7 +1,7 @@
 # Modelo Estatístico de Séries Temporais para Previsão de Inflação - Brasil
 
 **Autor:** Luiz Tiago Wilcke  
-**Versão:** 1.0.0  
+**Versão:** 1.0
 **Data:** Janeiro 2026
 
 ## 📋 Descrição
