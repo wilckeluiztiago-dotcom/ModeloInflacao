@@ -1,0 +1,90 @@
+======================================================================
+RELATÓRIO DE ANÁLISE DE COMPONENTES DA INFLAÇÃO
+======================================================================
+
+----------------------------------------------------------------------
+1. CONTRIBUIÇÃO POR GRUPO
+----------------------------------------------------------------------
+
+Alimentação e bebidas:
+  - Contribuição total: 14.029 p.p.
+  - Contribuição média: 0.195 p.p./mês
+  - Volatilidade: 0.100
+
+Artigos de residência:
+  - Contribuição total: 1.366 p.p.
+  - Contribuição média: 0.019 p.p./mês
+  - Volatilidade: 0.015
+
+Comunicação:
+  - Contribuição total: 1.147 p.p.
+  - Contribuição média: 0.016 p.p./mês
+  - Volatilidade: 0.012
+
+Despesas pessoais:
+  - Contribuição total: 5.844 p.p.
+  - Contribuição média: 0.081 p.p./mês
+  - Volatilidade: 0.037
+
+Educação:
+  - Contribuição total: 2.734 p.p.
+  - Contribuição média: 0.038 p.p./mês
+  - Volatilidade: 0.032
+
+Habitação:
+  - Contribuição total: 7.021 p.p.
+  - Contribuição média: 0.098 p.p./mês
+  - Volatilidade: 0.047
+
+Saúde e cuidados pessoais:
+  - Contribuição total: 9.879 p.p.
+  - Contribuição média: 0.137 p.p./mês
+  - Volatilidade: 0.060
+
+Transportes:
+  - Contribuição total: 10.125 p.p.
+  - Contribuição média: 0.141 p.p./mês
+  - Volatilidade: 0.100
+
+Vestuário:
+  - Contribuição total: 1.644 p.p.
+  - Contribuição média: 0.023 p.p./mês
+  - Volatilidade: 0.021
+
+----------------------------------------------------------------------
+2. GRUPOS MAIS IMPACTANTES
+----------------------------------------------------------------------
+
+Maiores contribuintes para ALTA:
+  • Alimentação e bebidas: +14.029 p.p.
+  • Transportes: +10.125 p.p.
+  • Saúde e cuidados pessoais: +9.879 p.p.
+  • Habitação: +7.021 p.p.
+  • Despesas pessoais: +5.844 p.p.
+
+Maiores contribuintes para QUEDA:
+  • Despesas pessoais: 5.844 p.p.
+  • Educação: 2.734 p.p.
+  • Vestuário: 1.644 p.p.
+  • Artigos de residência: 1.366 p.p.
+  • Comunicação: 1.147 p.p.
+
+----------------------------------------------------------------------
+3. SUBITENS MAIS AFETADOS
+----------------------------------------------------------------------
+
+Maior ALTA acumulada:
+  • Óleos e gorduras: +104.2%
+  • Passagem aérea: +99.2%
+  • Feijão: +92.0%
+  • Hortaliças: +84.4%
+  • Arroz: +82.4%
+
+Maior QUEDA acumulada:
+  • Acesso à internet: -0.6%
+  • Telefone celular: 7.8%
+  • Jogos de azar: 14.7%
+  • Produtos de higiene: 22.7%
+  • Transporte público: 22.7%
+
+======================================================================
